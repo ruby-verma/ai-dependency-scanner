@@ -14,6 +14,8 @@ from scanner.maven_parser import MavenDependency
 class FileDependencyInfo:
     internal_dependencies: List[str]
     external_dependencies: List[str]
+    is_leaf: bool = False
+    rewrite_priority: int = 0
 
 
 @dataclass
@@ -60,7 +62,15 @@ def build_dependency_matrix(
         for lib in external:
             libraries_usage.setdefault(lib, []).append(file_imports.file_path)
 
-    return DependencyMatrix(
+    matrix = DependencyMatrix(
         files=files_matrix,
         libraries=libraries_usage
     )
+
+    # ----------------------------------
+    # Compute leaf nodes
+    # ----------------------------------
+    for file_path, info in matrix.files.items():
+        info.is_leaf = len(info.internal_dependencies) == 0
+
+    return matrix

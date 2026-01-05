@@ -9,7 +9,9 @@ def dependency_matrix_to_dict(matrix: DependencyMatrix) -> Dict:
         "files": {
             file_path: {
                 "internal_dependencies": info.internal_dependencies,
-                "external_dependencies": info.external_dependencies
+                "external_dependencies": info.external_dependencies,
+                "is_leaf": info.is_leaf,
+                "rewrite_priority": info.rewrite_priority
             }
             for file_path, info in matrix.files.items()
         },
