@@ -1,0 +1,13 @@
+{
+  "version": 11,
+  "removed_packages": [
+    "javax.xml.bind",
+    "javax.activation",
+    "javax.annotation",
+    "javax.xml.ws",
+    "javax.jws"
+  ],
+  "removed_classes": [
+    "javax.xml.bind.DatatypeConverter"
+  ]
+}

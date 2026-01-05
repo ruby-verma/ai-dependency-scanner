@@ -1,0 +1,432 @@
+{
+  "metadata": {
+    "generated_at": "2025-12-30T06:05:00.895886Z",
+    "java_version": "11"
+  },
+  "dependency_matrix": {
+    "files": {
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\HibernateConfiguration.java": {
+        "internal_dependencies": [],
+        "external_dependencies": [
+          "org.springframework.beans.factory.annotation.Value",
+          "org.springframework.context.annotation.Bean",
+          "org.springframework.context.annotation.Configuration",
+          "org.springframework.jdbc.datasource.DriverManagerDataSource",
+          "org.springframework.orm.hibernate5.HibernateTransactionManager",
+          "org.springframework.orm.hibernate5.LocalSessionFactoryBean",
+          "org.springframework.transaction.annotation.EnableTransactionManagement"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\JtSpringProjectApplication.java": {
+        "internal_dependencies": [],
+        "external_dependencies": [
+          "org.springframework.boot.SpringApplication",
+          "org.springframework.boot.autoconfigure.SpringBootApplication",
+          "org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaAutoConfiguration"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\configuration\\SecurityConfiguration.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.models.User",
+          "com.jtspringproject.JtSpringProject.services.userService"
+        ],
+        "external_dependencies": [
+          "org.springframework.context.annotation.Bean",
+          "org.springframework.context.annotation.Configuration",
+          "org.springframework.core.annotation.Order",
+          "org.springframework.security.config.annotation.web.builders.HttpSecurity",
+          "org.springframework.security.core.userdetails.UserDetailsService",
+          "org.springframework.security.core.userdetails.UsernameNotFoundException",
+          "org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder",
+          "org.springframework.security.crypto.password.PasswordEncoder",
+          "org.springframework.security.web.SecurityFilterChain",
+          "org.springframework.security.web.util.matcher.AntPathRequestMatcher"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.models.Category",
+          "com.jtspringproject.JtSpringProject.models.Product",
+          "com.jtspringproject.JtSpringProject.models.User",
+          "com.jtspringproject.JtSpringProject.services.categoryService",
+          "com.jtspringproject.JtSpringProject.services.productService",
+          "com.jtspringproject.JtSpringProject.services.userService"
+        ],
+        "external_dependencies": [
+          "org.springframework.beans.factory.annotation.Autowired",
+          "org.springframework.security.authentication.UsernamePasswordAuthenticationToken",
+          "org.springframework.security.core.Authentication",
+          "org.springframework.security.core.context.SecurityContextHolder",
+          "org.springframework.stereotype.Controller",
+          "org.springframework.ui.Model",
+          "org.springframework.web.bind.annotation.GetMapping",
+          "org.springframework.web.bind.annotation.PathVariable",
+          "org.springframework.web.bind.annotation.PostMapping",
+          "org.springframework.web.bind.annotation.RequestMapping",
+          "org.springframework.web.bind.annotation.RequestMethod",
+          "org.springframework.web.bind.annotation.RequestParam",
+          "org.springframework.web.servlet.ModelAndView"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\ErrorController.java": {
+        "internal_dependencies": [],
+        "external_dependencies": [
+          "org.springframework.stereotype.Controller",
+          "org.springframework.web.bind.annotation.GetMapping"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\UserController.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.models.Cart",
+          "com.jtspringproject.JtSpringProject.models.Product",
+          "com.jtspringproject.JtSpringProject.models.User",
+          "com.jtspringproject.JtSpringProject.services.cartService",
+          "com.jtspringproject.JtSpringProject.services.userService",
+          "com.jtspringproject.JtSpringProject.services.productService",
+          "com.jtspringproject.JtSpringProject.services.cartService"
+        ],
+        "external_dependencies": [
+          "org.springframework.beans.factory.annotation.Autowired",
+          "org.springframework.security.core.context.SecurityContextHolder",
+          "org.springframework.stereotype.Controller",
+          "org.springframework.ui.Model",
+          "org.springframework.web.bind.annotation.*",
+          "org.springframework.web.servlet.ModelAndView"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\cartDao.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.models.Cart",
+          "com.jtspringproject.JtSpringProject.models.Category"
+        ],
+        "external_dependencies": [
+          "org.hibernate.SessionFactory",
+          "org.springframework.beans.factory.annotation.Autowired",
+          "org.springframework.stereotype.Repository",
+          "org.springframework.transaction.annotation.Transactional"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\cartProductDao.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.models.Cart",
+          "com.jtspringproject.JtSpringProject.models.CartProduct",
+          "com.jtspringproject.JtSpringProject.models.Product"
+        ],
+        "external_dependencies": [
+          "org.hibernate.SessionFactory",
+          "org.springframework.beans.factory.annotation.Autowired",
+          "org.springframework.stereotype.Repository",
+          "org.springframework.transaction.annotation.Transactional"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\categoryDao.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.models.Category"
+        ],
+        "external_dependencies": [
+          "org.hibernate.Session",
+          "org.hibernate.SessionFactory",
+          "org.springframework.beans.factory.annotation.Autowired",
+          "org.springframework.stereotype.Repository",
+          "org.springframework.transaction.annotation.Transactional"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\productDao.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.models.Category",
+          "com.jtspringproject.JtSpringProject.models.Product"
+        ],
+        "external_dependencies": [
+          "org.hibernate.Session",
+          "org.hibernate.SessionFactory",
+          "org.springframework.beans.factory.annotation.Autowired",
+          "org.springframework.stereotype.Repository",
+          "org.springframework.transaction.annotation.Transactional"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\userDao.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.models.User"
+        ],
+        "external_dependencies": [
+          "org.hibernate.Session",
+          "org.hibernate.SessionFactory",
+          "org.hibernate.query.Query",
+          "org.springframework.beans.factory.annotation.Autowired",
+          "org.springframework.stereotype.Repository",
+          "org.springframework.transaction.annotation.Transactional"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\models\\Cart.java": {
+        "internal_dependencies": [],
+        "external_dependencies": []
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\models\\CartProduct.java": {
+        "internal_dependencies": [],
+        "external_dependencies": []
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\models\\CartProductId.java": {
+        "internal_dependencies": [],
+        "external_dependencies": []
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\models\\Category.java": {
+        "internal_dependencies": [],
+        "external_dependencies": []
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\models\\Product.java": {
+        "internal_dependencies": [],
+        "external_dependencies": []
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\models\\User.java": {
+        "internal_dependencies": [],
+        "external_dependencies": []
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\repository\\CartProductRepository.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.models.CartProduct",
+          "com.jtspringproject.JtSpringProject.models.CartProductId"
+        ],
+        "external_dependencies": [
+          "org.springframework.data.jpa.repository.JpaRepository"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\cartService.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.dao.cartDao",
+          "com.jtspringproject.JtSpringProject.models.Cart",
+          "com.jtspringproject.JtSpringProject.models.Category"
+        ],
+        "external_dependencies": [
+          "org.springframework.beans.factory.annotation.Autowired",
+          "org.springframework.stereotype.Service"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\categoryService.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.dao.categoryDao",
+          "com.jtspringproject.JtSpringProject.models.Category"
+        ],
+        "external_dependencies": [
+          "org.springframework.beans.factory.annotation.Autowired",
+          "org.springframework.stereotype.Service",
+          "net.bytebuddy.dynamic.DynamicType.Builder.InnerTypeDefinition"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\productService.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.dao.productDao",
+          "com.jtspringproject.JtSpringProject.models.Product"
+        ],
+        "external_dependencies": [
+          "org.springframework.beans.factory.annotation.Autowired",
+          "org.springframework.stereotype.Service"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\userService.java": {
+        "internal_dependencies": [
+          "com.jtspringproject.JtSpringProject.models.*",
+          "com.jtspringproject.JtSpringProject.dao.userDao",
+          "com.jtspringproject.JtSpringProject.models.User"
+        ],
+        "external_dependencies": [
+          "org.springframework.beans.factory.annotation.Autowired",
+          "org.springframework.dao.DataIntegrityViolationException",
+          "org.springframework.stereotype.Service"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\test\\java\\com\\jtspringproject\\JtSpringProject\\JtSpringProjectApplicationTests.java": {
+        "internal_dependencies": [],
+        "external_dependencies": [
+          "org.junit.jupiter.api.Test",
+          "org.springframework.boot.test.context.SpringBootTest"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\test\\java\\com\\jtspringproject\\JtSpringProject\\models\\CartProductIdTest.java": {
+        "internal_dependencies": [],
+        "external_dependencies": [
+          "org.junit.jupiter.api.Test",
+          "org.junit.jupiter.api.Assertions.*"
+        ]
+      },
+      "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\test\\java\\com\\jtspringproject\\JtSpringProject\\models\\CartProductTest.java": {
+        "internal_dependencies": [],
+        "external_dependencies": [
+          "org.junit.jupiter.api.Test",
+          "org.junit.jupiter.api.Assertions.*"
+        ]
+      }
+    },
+    "libraries": {
+      "org.springframework.beans.factory.annotation.Value": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\HibernateConfiguration.java"
+      ],
+      "org.springframework.context.annotation.Bean": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\HibernateConfiguration.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\configuration\\SecurityConfiguration.java"
+      ],
+      "org.springframework.context.annotation.Configuration": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\HibernateConfiguration.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\configuration\\SecurityConfiguration.java"
+      ],
+      "org.springframework.jdbc.datasource.DriverManagerDataSource": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\HibernateConfiguration.java"
+      ],
+      "org.springframework.orm.hibernate5.HibernateTransactionManager": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\HibernateConfiguration.java"
+      ],
+      "org.springframework.orm.hibernate5.LocalSessionFactoryBean": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\HibernateConfiguration.java"
+      ],
+      "org.springframework.transaction.annotation.EnableTransactionManagement": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\HibernateConfiguration.java"
+      ],
+      "org.springframework.boot.SpringApplication": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\JtSpringProjectApplication.java"
+      ],
+      "org.springframework.boot.autoconfigure.SpringBootApplication": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\JtSpringProjectApplication.java"
+      ],
+      "org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaAutoConfiguration": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\JtSpringProjectApplication.java"
+      ],
+      "org.springframework.core.annotation.Order": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\configuration\\SecurityConfiguration.java"
+      ],
+      "org.springframework.security.config.annotation.web.builders.HttpSecurity": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\configuration\\SecurityConfiguration.java"
+      ],
+      "org.springframework.security.core.userdetails.UserDetailsService": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\configuration\\SecurityConfiguration.java"
+      ],
+      "org.springframework.security.core.userdetails.UsernameNotFoundException": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\configuration\\SecurityConfiguration.java"
+      ],
+      "org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\configuration\\SecurityConfiguration.java"
+      ],
+      "org.springframework.security.crypto.password.PasswordEncoder": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\configuration\\SecurityConfiguration.java"
+      ],
+      "org.springframework.security.web.SecurityFilterChain": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\configuration\\SecurityConfiguration.java"
+      ],
+      "org.springframework.security.web.util.matcher.AntPathRequestMatcher": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\configuration\\SecurityConfiguration.java"
+      ],
+      "org.springframework.beans.factory.annotation.Autowired": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\UserController.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\cartDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\cartProductDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\categoryDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\productDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\userDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\cartService.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\categoryService.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\productService.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\userService.java"
+      ],
+      "org.springframework.security.authentication.UsernamePasswordAuthenticationToken": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java"
+      ],
+      "org.springframework.security.core.Authentication": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java"
+      ],
+      "org.springframework.security.core.context.SecurityContextHolder": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\UserController.java"
+      ],
+      "org.springframework.stereotype.Controller": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\ErrorController.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\UserController.java"
+      ],
+      "org.springframework.ui.Model": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\UserController.java"
+      ],
+      "org.springframework.web.bind.annotation.GetMapping": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\ErrorController.java"
+      ],
+      "org.springframework.web.bind.annotation.PathVariable": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java"
+      ],
+      "org.springframework.web.bind.annotation.PostMapping": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java"
+      ],
+      "org.springframework.web.bind.annotation.RequestMapping": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java"
+      ],
+      "org.springframework.web.bind.annotation.RequestMethod": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java"
+      ],
+      "org.springframework.web.bind.annotation.RequestParam": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java"
+      ],
+      "org.springframework.web.servlet.ModelAndView": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\AdminController.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\UserController.java"
+      ],
+      "org.springframework.web.bind.annotation.*": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\controller\\UserController.java"
+      ],
+      "org.hibernate.SessionFactory": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\cartDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\cartProductDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\categoryDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\productDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\userDao.java"
+      ],
+      "org.springframework.stereotype.Repository": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\cartDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\cartProductDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\categoryDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\productDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\userDao.java"
+      ],
+      "org.springframework.transaction.annotation.Transactional": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\cartDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\cartProductDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\categoryDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\productDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\userDao.java"
+      ],
+      "org.hibernate.Session": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\categoryDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\productDao.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\userDao.java"
+      ],
+      "org.hibernate.query.Query": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\dao\\userDao.java"
+      ],
+      "org.springframework.data.jpa.repository.JpaRepository": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\repository\\CartProductRepository.java"
+      ],
+      "org.springframework.stereotype.Service": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\cartService.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\categoryService.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\productService.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\userService.java"
+      ],
+      "net.bytebuddy.dynamic.DynamicType.Builder.InnerTypeDefinition": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\categoryService.java"
+      ],
+      "org.springframework.dao.DataIntegrityViolationException": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\main\\java\\com\\jtspringproject\\JtSpringProject\\services\\userService.java"
+      ],
+      "org.junit.jupiter.api.Test": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\test\\java\\com\\jtspringproject\\JtSpringProject\\JtSpringProjectApplicationTests.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\test\\java\\com\\jtspringproject\\JtSpringProject\\models\\CartProductIdTest.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\test\\java\\com\\jtspringproject\\JtSpringProject\\models\\CartProductTest.java"
+      ],
+      "org.springframework.boot.test.context.SpringBootTest": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\test\\java\\com\\jtspringproject\\JtSpringProject\\JtSpringProjectApplicationTests.java"
+      ],
+      "org.junit.jupiter.api.Assertions.*": [
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\test\\java\\com\\jtspringproject\\JtSpringProject\\models\\CartProductIdTest.java",
+        "D:\\Workspaces\\E-commerce-project-springBoot-master2\\JtProject\\src\\test\\java\\com\\jtspringproject\\JtSpringProject\\models\\CartProductTest.java"
+      ]
+    }
+  }
+}

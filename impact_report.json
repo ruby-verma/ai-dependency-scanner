@@ -1,0 +1,11 @@
+{
+  "metadata": {
+    "generated_at": "2025-12-30T06:05:00.903530Z",
+    "java_upgrade": {
+      "from": "11",
+      "to": "21"
+    },
+    "reason": "Dynamic Java version upgrade analysis"
+  },
+  "impacted_files": []
+}
